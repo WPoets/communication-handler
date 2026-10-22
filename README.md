@@ -7,6 +7,9 @@ Adds support to Awesome Enterprise for sending emails, SMS, and push notificatio
 
 ### Changelog  
 
+##### 1.1.0
+* Improved: Updated dependencies
+
 ##### 1.0.9
 * Improved: Updated AWS SDK requirement
   
