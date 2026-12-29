@@ -7,6 +7,10 @@ Adds support to Awesome Enterprise for sending emails, SMS, and push notificatio
 
 ### Changelog  
 
+##### 1.1.2
+* Security: Notification log values are now bound as query parameters. Updating is recommended.
+* Changed: Subject and message are logged exactly as sent. Quotes are kept and shortcodes are not expanded.
+
 ##### 1.1.1
 * Improved: Updated dependencies
 * 
